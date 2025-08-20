@@ -1,0 +1,6 @@
+OrderID,CustomerID,ProductName,Category,OrderDate,Quantity,UnitPrice,TotalAmount
+1001,C001,Laptop,Electronics,2023-01-12,1,55000,55000
+1002,C002,Mobile,Electronics,2023-01-13,2,15000,30000
+1003,C003,T-Shirt,Fashion,2023-01-14,3,500,1500
+1004,C004,Headphones,Electronics,2023-01-15,1,2000,2000
+1005,C005,Shoes,Fashion,2023-01-15,2,1200,2400
